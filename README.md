@@ -1,0 +1,3 @@
+# TypeSense
+
+Learning Typesense
